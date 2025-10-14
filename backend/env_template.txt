@@ -1,0 +1,15 @@
+# Copy this file to .env and fill in your actual values
+
+# OpenAI API Configuration (REQUIRED)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Database Configuration (for future use)
+DATABASE_URL=postgresql://user:password@localhost:5432/error_logs_db
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+DEBUG=True
+
+# CORS Configuration (add your frontend URLs here)
+ALLOWED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
